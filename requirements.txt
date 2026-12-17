@@ -1,0 +1,9 @@
+# Install PyTorch with CUDA FIRST (see README step 3), then: pip install -r requirements.txt
+transformers>=4.40
+datasets>=2.19
+peft>=0.10
+accelerate>=0.30
+scikit-learn>=1.3
+pandas>=2.0
+matplotlib>=3.8
+numpy>=1.26

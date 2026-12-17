@@ -1,0 +1,10 @@
+check,value,target,passed
+EYM Frobenius ||A-A_k||_F^2 = sum_{i>k} s_i^2,518.583,518.583,True
+EYM spectral ||A-A_k||_2 = s_{k+1},7.92068,7.92068,True
+balanced factors reproduce A_k,4.15246e-15,0,True
+Thm 4.1 data-aware error equals prediction,17123.1,17123.1,True
+Thm 4.1 data-aware beats plain,17123.1,< 24011.1,True
+Cor 4.2 data-aware(W=I) = PCA projector BB^T,2.22878e-14,0,True
+full-rank plain network = original (max abs diff),2.23517e-08,0,True
+full-rank data_aware network = original (max abs diff),2.23517e-08,0,True
+conv second moment equals unfolded patches,7.71021e-08,0,True

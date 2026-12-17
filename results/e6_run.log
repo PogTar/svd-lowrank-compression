@@ -1,0 +1,29 @@
+[15:21:14] mode: FULL | device: NVIDIA GeForce RTX 3060 | torch 2.14.1+cu130 | experiments: ['e6']
+[15:21:14] ===== e6: e6_latency =====
+[15:21:15] E6 mlp cpu bs=1  original: 0.073 ms
+[15:21:15] E6 mlp cpu bs=1  rho=0.25: 0.065 ms
+[15:21:15] E6 mlp cpu bs=1   rho=0.5: 0.076 ms
+[15:21:15] E6 mlp cpu bs=128  original: 0.502 ms
+[15:21:15] E6 mlp cpu bs=128  rho=0.25: 0.329 ms
+[15:21:15] E6 mlp cpu bs=128   rho=0.5: 0.433 ms
+[15:21:16] E6 mlp cuda bs=1  original: 0.195 ms
+[15:21:16] E6 mlp cuda bs=1  rho=0.25: 0.218 ms
+[15:21:16] E6 mlp cuda bs=1   rho=0.5: 0.228 ms
+[15:21:16] E6 mlp cuda bs=128  original: 0.233 ms
+[15:21:16] E6 mlp cuda bs=128  rho=0.25: 0.373 ms
+[15:21:17] E6 mlp cuda bs=128   rho=0.5: 0.277 ms
+[15:21:18] E6 cnn cpu bs=1  original: 1.998 ms
+[15:21:18] E6 cnn cpu bs=1  rho=0.25: 1.539 ms
+[15:21:19] E6 cnn cpu bs=1   rho=0.5: 1.787 ms
+[15:22:15] E6 cnn cpu bs=128  original: 160.382 ms
+[15:22:54] E6 cnn cpu bs=128  rho=0.25: 109.497 ms
+[15:23:43] E6 cnn cpu bs=128   rho=0.5: 141.036 ms
+[15:23:46] E6 cnn cuda bs=1  original: 0.846 ms
+[15:23:47] E6 cnn cuda bs=1  rho=0.25: 1.140 ms
+[15:23:48] E6 cnn cuda bs=1   rho=0.5: 1.428 ms
+[15:23:51] E6 cnn cuda bs=128  original: 5.821 ms
+[15:23:53] E6 cnn cuda bs=128  rho=0.25: 4.027 ms
+[15:23:55] E6 cnn cuda bs=128   rho=0.5: 4.754 ms
+[15:23:55] ===== e6 finished in 2.7 min =====
+[15:23:55] done. Results are in /mnt/e/linear_alg_project/svd_experiments/results
+EXIT=0

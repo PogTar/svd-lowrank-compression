@@ -1,0 +1,7 @@
+model,seed,dataset,test_acc,params,macs,epochs,train_seconds,device
+mlp,0,fashion,89.29,535818,535040,15,36.1,cuda
+mlp,1,fashion,89.75,535818,535040,15,35.9,cuda
+mlp,2,fashion,89.83,535818,535040,15,36.6,cuda
+cnn,0,cifar10,91.99,1214666,152832512,40,209.8,cuda
+cnn,1,cifar10,91.64,1214666,152832512,40,194.7,cuda
+cnn,2,cifar10,91.82,1214666,152832512,40,194.7,cuda

@@ -1,0 +1,727 @@
+[13:44:52] mode: FULL | device: NVIDIA GeForce RTX 3060 | torch 2.14.1+cu130 | experiments: ['e5']
+[13:44:52] ===== e5: e5_lora =====
+[13:45:48] E5: 67349 training / 872 validation sentences, model distilbert-base-uncased
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1090.58it/s]
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: /mnt/e/linear_alg_project/svd_experiments/data/models/distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_layer_norm.weight | UNEXPECTED | 
+vocab_projector.bias    | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+vocab_transform.weight  | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+classifier.bias         | MISSING    | 
+classifier.weight       | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+pre_classifier.weight   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+[13:46:04]   full seed 0 epoch 1/2 step 200/4210 (5%) loss 0.5096 | 0.2 min elapsed, ~4.1 min left
+[13:46:16]   full seed 0 epoch 1/2 step 400/4210 (10%) loss 0.2985 | 0.4 min elapsed, ~3.8 min left
+[13:46:27]   full seed 0 epoch 1/2 step 600/4210 (14%) loss 0.2656 | 0.6 min elapsed, ~3.6 min left
+[13:46:39]   full seed 0 epoch 1/2 step 800/4210 (19%) loss 0.2424 | 0.8 min elapsed, ~3.4 min left
+[13:46:50]   full seed 0 epoch 1/2 step 1000/4210 (24%) loss 0.2184 | 1.0 min elapsed, ~3.1 min left
+[13:47:02]   full seed 0 epoch 1/2 step 1200/4210 (29%) loss 0.2061 | 1.2 min elapsed, ~2.9 min left
+[13:47:14]   full seed 0 epoch 1/2 step 1400/4210 (33%) loss 0.1993 | 1.4 min elapsed, ~2.7 min left
+[13:47:25]   full seed 0 epoch 1/2 step 1600/4210 (38%) loss 0.1863 | 1.6 min elapsed, ~2.5 min left
+[13:47:37]   full seed 0 epoch 1/2 step 1800/4210 (43%) loss 0.1763 | 1.8 min elapsed, ~2.4 min left
+[13:47:49]   full seed 0 epoch 1/2 step 2000/4210 (48%) loss 0.1723 | 2.0 min elapsed, ~2.2 min left
+[13:48:01]   full seed 0 epoch 2/2 step 2200/4210 (52%) loss 0.1474 | 2.2 min elapsed, ~2.0 min left
+[13:48:13]   full seed 0 epoch 2/2 step 2400/4210 (57%) loss 0.1195 | 2.4 min elapsed, ~1.8 min left
+[13:48:24]   full seed 0 epoch 2/2 step 2600/4210 (62%) loss 0.1263 | 2.5 min elapsed, ~1.6 min left
+[13:48:36]   full seed 0 epoch 2/2 step 2800/4210 (67%) loss 0.1222 | 2.7 min elapsed, ~1.4 min left
+[13:48:48]   full seed 0 epoch 2/2 step 3000/4210 (71%) loss 0.1200 | 2.9 min elapsed, ~1.2 min left
+[13:48:59]   full seed 0 epoch 2/2 step 3200/4210 (76%) loss 0.1223 | 3.1 min elapsed, ~1.0 min left
+[13:49:11]   full seed 0 epoch 2/2 step 3400/4210 (81%) loss 0.1155 | 3.3 min elapsed, ~0.8 min left
+[13:49:22]   full seed 0 epoch 2/2 step 3600/4210 (86%) loss 0.1100 | 3.5 min elapsed, ~0.6 min left
+[13:49:34]   full seed 0 epoch 2/2 step 3800/4210 (90%) loss 0.1170 | 3.7 min elapsed, ~0.4 min left
+[13:49:46]   full seed 0 epoch 2/2 step 4000/4210 (95%) loss 0.1210 | 3.9 min elapsed, ~0.2 min left
+[13:49:57]   full seed 0 epoch 2/2 step 4200/4210 (100%) loss 0.1031 | 4.1 min elapsed, ~0.0 min left
+[13:49:58]   full seed 0 epoch 2/2 step 4210/4210 (100%) loss 0.0899 | 4.1 min elapsed, ~0.0 min left
+[13:49:58] E5 full fine-tuning seed 0: 90.60%
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1070.31it/s]
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: /mnt/e/linear_alg_project/svd_experiments/data/models/distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_layer_norm.weight | UNEXPECTED | 
+vocab_projector.bias    | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+vocab_transform.weight  | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+classifier.bias         | MISSING    | 
+classifier.weight       | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+pre_classifier.weight   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+[13:50:07]   LoRA r=1 seed 0 epoch 1/2 step 200/4210 (5%) loss 0.4854 | 0.1 min elapsed, ~2.2 min left
+[13:50:13]   LoRA r=1 seed 0 epoch 1/2 step 400/4210 (10%) loss 0.3274 | 0.2 min elapsed, ~2.0 min left
+[13:50:20]   LoRA r=1 seed 0 epoch 1/2 step 600/4210 (14%) loss 0.3044 | 0.3 min elapsed, ~1.9 min left
+[13:50:26]   LoRA r=1 seed 0 epoch 1/2 step 800/4210 (19%) loss 0.2911 | 0.4 min elapsed, ~1.8 min left
+[13:50:32]   LoRA r=1 seed 0 epoch 1/2 step 1000/4210 (24%) loss 0.2824 | 0.5 min elapsed, ~1.7 min left
+[13:50:39]   LoRA r=1 seed 0 epoch 1/2 step 1200/4210 (29%) loss 0.2752 | 0.6 min elapsed, ~1.6 min left
+[13:50:45]   LoRA r=1 seed 0 epoch 1/2 step 1400/4210 (33%) loss 0.2807 | 0.7 min elapsed, ~1.5 min left
+[13:50:51]   LoRA r=1 seed 0 epoch 1/2 step 1600/4210 (38%) loss 0.2670 | 0.9 min elapsed, ~1.4 min left
+[13:50:58]   LoRA r=1 seed 0 epoch 1/2 step 1800/4210 (43%) loss 0.2598 | 1.0 min elapsed, ~1.3 min left
+[13:51:04]   LoRA r=1 seed 0 epoch 1/2 step 2000/4210 (48%) loss 0.2467 | 1.1 min elapsed, ~1.2 min left
+[13:51:11]   LoRA r=1 seed 0 epoch 2/2 step 2200/4210 (52%) loss 0.2495 | 1.2 min elapsed, ~1.1 min left
+[13:51:17]   LoRA r=1 seed 0 epoch 2/2 step 2400/4210 (57%) loss 0.2411 | 1.3 min elapsed, ~1.0 min left
+[13:51:23]   LoRA r=1 seed 0 epoch 2/2 step 2600/4210 (62%) loss 0.2467 | 1.4 min elapsed, ~0.9 min left
+[13:51:30]   LoRA r=1 seed 0 epoch 2/2 step 2800/4210 (67%) loss 0.2383 | 1.5 min elapsed, ~0.7 min left
+[13:51:36]   LoRA r=1 seed 0 epoch 2/2 step 3000/4210 (71%) loss 0.2349 | 1.6 min elapsed, ~0.6 min left
+[13:51:42]   LoRA r=1 seed 0 epoch 2/2 step 3200/4210 (76%) loss 0.2398 | 1.7 min elapsed, ~0.5 min left
+[13:51:49]   LoRA r=1 seed 0 epoch 2/2 step 3400/4210 (81%) loss 0.2368 | 1.8 min elapsed, ~0.4 min left
+[13:51:55]   LoRA r=1 seed 0 epoch 2/2 step 3600/4210 (86%) loss 0.2242 | 1.9 min elapsed, ~0.3 min left
+[13:52:02]   LoRA r=1 seed 0 epoch 2/2 step 3800/4210 (90%) loss 0.2355 | 2.0 min elapsed, ~0.2 min left
+[13:52:08]   LoRA r=1 seed 0 epoch 2/2 step 4000/4210 (95%) loss 0.2230 | 2.1 min elapsed, ~0.1 min left
+[13:52:14]   LoRA r=1 seed 0 epoch 2/2 step 4200/4210 (100%) loss 0.2160 | 2.2 min elapsed, ~0.0 min left
+[13:52:15]   LoRA r=1 seed 0 epoch 2/2 step 4210/4210 (100%) loss 0.2274 | 2.2 min elapsed, ~0.0 min left
+[13:52:15] E5 LoRA r=1 seed 0: 89.22% (610562 trainable parameters)
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1179.02it/s]
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: /mnt/e/linear_alg_project/svd_experiments/data/models/distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_layer_norm.weight | UNEXPECTED | 
+vocab_projector.bias    | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+vocab_transform.weight  | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+classifier.bias         | MISSING    | 
+classifier.weight       | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+pre_classifier.weight   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+[13:52:25]   LoRA r=2 seed 0 epoch 1/2 step 200/4210 (5%) loss 0.4737 | 0.1 min elapsed, ~2.2 min left
+[13:52:31]   LoRA r=2 seed 0 epoch 1/2 step 400/4210 (10%) loss 0.3219 | 0.2 min elapsed, ~2.1 min left
+[13:52:38]   LoRA r=2 seed 0 epoch 1/2 step 600/4210 (14%) loss 0.2974 | 0.3 min elapsed, ~2.0 min left
+[13:52:44]   LoRA r=2 seed 0 epoch 1/2 step 800/4210 (19%) loss 0.2866 | 0.4 min elapsed, ~1.9 min left
+[13:52:50]   LoRA r=2 seed 0 epoch 1/2 step 1000/4210 (24%) loss 0.2783 | 0.5 min elapsed, ~1.7 min left
+[13:52:57]   LoRA r=2 seed 0 epoch 1/2 step 1200/4210 (29%) loss 0.2696 | 0.6 min elapsed, ~1.6 min left
+[13:53:03]   LoRA r=2 seed 0 epoch 1/2 step 1400/4210 (33%) loss 0.2755 | 0.8 min elapsed, ~1.5 min left
+[13:53:10]   LoRA r=2 seed 0 epoch 1/2 step 1600/4210 (38%) loss 0.2628 | 0.9 min elapsed, ~1.4 min left
+[13:53:16]   LoRA r=2 seed 0 epoch 1/2 step 1800/4210 (43%) loss 0.2505 | 1.0 min elapsed, ~1.3 min left
+[13:53:23]   LoRA r=2 seed 0 epoch 1/2 step 2000/4210 (48%) loss 0.2423 | 1.1 min elapsed, ~1.2 min left
+[13:53:29]   LoRA r=2 seed 0 epoch 2/2 step 2200/4210 (52%) loss 0.2406 | 1.2 min elapsed, ~1.1 min left
+[13:53:36]   LoRA r=2 seed 0 epoch 2/2 step 2400/4210 (57%) loss 0.2293 | 1.3 min elapsed, ~1.0 min left
+[13:53:42]   LoRA r=2 seed 0 epoch 2/2 step 2600/4210 (62%) loss 0.2370 | 1.4 min elapsed, ~0.9 min left
+[13:53:48]   LoRA r=2 seed 0 epoch 2/2 step 2800/4210 (67%) loss 0.2244 | 1.5 min elapsed, ~0.8 min left
+[13:53:55]   LoRA r=2 seed 0 epoch 2/2 step 3000/4210 (71%) loss 0.2244 | 1.6 min elapsed, ~0.7 min left
+[13:54:01]   LoRA r=2 seed 0 epoch 2/2 step 3200/4210 (76%) loss 0.2282 | 1.7 min elapsed, ~0.5 min left
+[13:54:08]   LoRA r=2 seed 0 epoch 2/2 step 3400/4210 (81%) loss 0.2244 | 1.8 min elapsed, ~0.4 min left
+[13:54:14]   LoRA r=2 seed 0 epoch 2/2 step 3600/4210 (86%) loss 0.2107 | 1.9 min elapsed, ~0.3 min left
+[13:54:21]   LoRA r=2 seed 0 epoch 2/2 step 3800/4210 (90%) loss 0.2207 | 2.0 min elapsed, ~0.2 min left
+[13:54:27]   LoRA r=2 seed 0 epoch 2/2 step 4000/4210 (95%) loss 0.2122 | 2.2 min elapsed, ~0.1 min left
+[13:54:34]   LoRA r=2 seed 0 epoch 2/2 step 4200/4210 (100%) loss 0.2025 | 2.3 min elapsed, ~0.0 min left
+[13:54:34]   LoRA r=2 seed 0 epoch 2/2 step 4210/4210 (100%) loss 0.2073 | 2.3 min elapsed, ~0.0 min left
+[13:54:34] E5 LoRA r=2 seed 0: 88.88% (628994 trainable parameters)
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1154.12it/s]
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: /mnt/e/linear_alg_project/svd_experiments/data/models/distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_layer_norm.weight | UNEXPECTED | 
+vocab_projector.bias    | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+vocab_transform.weight  | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+classifier.bias         | MISSING    | 
+classifier.weight       | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+pre_classifier.weight   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+[13:54:44]   LoRA r=4 seed 0 epoch 1/2 step 200/4210 (5%) loss 0.4624 | 0.1 min elapsed, ~2.3 min left
+[13:54:50]   LoRA r=4 seed 0 epoch 1/2 step 400/4210 (10%) loss 0.3165 | 0.2 min elapsed, ~2.1 min left
+[13:54:57]   LoRA r=4 seed 0 epoch 1/2 step 600/4210 (14%) loss 0.2933 | 0.3 min elapsed, ~2.0 min left
+[13:55:03]   LoRA r=4 seed 0 epoch 1/2 step 800/4210 (19%) loss 0.2797 | 0.4 min elapsed, ~1.9 min left
+[13:55:10]   LoRA r=4 seed 0 epoch 1/2 step 1000/4210 (24%) loss 0.2711 | 0.5 min elapsed, ~1.7 min left
+[13:55:16]   LoRA r=4 seed 0 epoch 1/2 step 1200/4210 (29%) loss 0.2632 | 0.7 min elapsed, ~1.6 min left
+[13:55:23]   LoRA r=4 seed 0 epoch 1/2 step 1400/4210 (33%) loss 0.2661 | 0.8 min elapsed, ~1.5 min left
+[13:55:29]   LoRA r=4 seed 0 epoch 1/2 step 1600/4210 (38%) loss 0.2537 | 0.9 min elapsed, ~1.4 min left
+[13:55:36]   LoRA r=4 seed 0 epoch 1/2 step 1800/4210 (43%) loss 0.2387 | 1.0 min elapsed, ~1.3 min left
+[13:55:42]   LoRA r=4 seed 0 epoch 1/2 step 2000/4210 (48%) loss 0.2339 | 1.1 min elapsed, ~1.2 min left
+[13:55:49]   LoRA r=4 seed 0 epoch 2/2 step 2200/4210 (52%) loss 0.2291 | 1.2 min elapsed, ~1.1 min left
+[13:55:55]   LoRA r=4 seed 0 epoch 2/2 step 2400/4210 (57%) loss 0.2185 | 1.3 min elapsed, ~1.0 min left
+[13:56:02]   LoRA r=4 seed 0 epoch 2/2 step 2600/4210 (62%) loss 0.2229 | 1.4 min elapsed, ~0.9 min left
+[13:56:08]   LoRA r=4 seed 0 epoch 2/2 step 2800/4210 (67%) loss 0.2118 | 1.5 min elapsed, ~0.8 min left
+[13:56:15]   LoRA r=4 seed 0 epoch 2/2 step 3000/4210 (71%) loss 0.2114 | 1.6 min elapsed, ~0.7 min left
+[13:56:21]   LoRA r=4 seed 0 epoch 2/2 step 3200/4210 (76%) loss 0.2161 | 1.7 min elapsed, ~0.5 min left
+[13:56:28]   LoRA r=4 seed 0 epoch 2/2 step 3400/4210 (81%) loss 0.2120 | 1.8 min elapsed, ~0.4 min left
+[13:56:34]   LoRA r=4 seed 0 epoch 2/2 step 3600/4210 (86%) loss 0.2003 | 2.0 min elapsed, ~0.3 min left
+[13:56:41]   LoRA r=4 seed 0 epoch 2/2 step 3800/4210 (90%) loss 0.2092 | 2.1 min elapsed, ~0.2 min left
+[13:56:47]   LoRA r=4 seed 0 epoch 2/2 step 4000/4210 (95%) loss 0.2002 | 2.2 min elapsed, ~0.1 min left
+[13:56:54]   LoRA r=4 seed 0 epoch 2/2 step 4200/4210 (100%) loss 0.1935 | 2.3 min elapsed, ~0.0 min left
+[13:56:54]   LoRA r=4 seed 0 epoch 2/2 step 4210/4210 (100%) loss 0.1918 | 2.3 min elapsed, ~0.0 min left
+[13:56:54] E5 LoRA r=4 seed 0: 88.53% (665858 trainable parameters)
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1151.40it/s]
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: /mnt/e/linear_alg_project/svd_experiments/data/models/distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_layer_norm.weight | UNEXPECTED | 
+vocab_projector.bias    | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+vocab_transform.weight  | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+classifier.bias         | MISSING    | 
+classifier.weight       | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+pre_classifier.weight   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+[13:57:04]   LoRA r=8 seed 0 epoch 1/2 step 200/4210 (5%) loss 0.4503 | 0.1 min elapsed, ~2.3 min left
+[13:57:11]   LoRA r=8 seed 0 epoch 1/2 step 400/4210 (10%) loss 0.3133 | 0.2 min elapsed, ~2.1 min left
+[13:57:18]   LoRA r=8 seed 0 epoch 1/2 step 600/4210 (14%) loss 0.2902 | 0.3 min elapsed, ~2.0 min left
+[13:57:24]   LoRA r=8 seed 0 epoch 1/2 step 800/4210 (19%) loss 0.2796 | 0.4 min elapsed, ~1.9 min left
+[13:57:31]   LoRA r=8 seed 0 epoch 1/2 step 1000/4210 (24%) loss 0.2659 | 0.6 min elapsed, ~1.8 min left
+[13:57:37]   LoRA r=8 seed 0 epoch 1/2 step 1200/4210 (29%) loss 0.2582 | 0.7 min elapsed, ~1.6 min left
+[13:57:43]   LoRA r=8 seed 0 epoch 1/2 step 1400/4210 (33%) loss 0.2582 | 0.8 min elapsed, ~1.5 min left
+[13:57:50]   LoRA r=8 seed 0 epoch 1/2 step 1600/4210 (38%) loss 0.2423 | 0.9 min elapsed, ~1.4 min left
+[13:57:57]   LoRA r=8 seed 0 epoch 1/2 step 1800/4210 (43%) loss 0.2312 | 1.0 min elapsed, ~1.3 min left
+[13:58:03]   LoRA r=8 seed 0 epoch 1/2 step 2000/4210 (48%) loss 0.2256 | 1.1 min elapsed, ~1.2 min left
+[13:58:09]   LoRA r=8 seed 0 epoch 2/2 step 2200/4210 (52%) loss 0.2184 | 1.2 min elapsed, ~1.1 min left
+[13:58:16]   LoRA r=8 seed 0 epoch 2/2 step 2400/4210 (57%) loss 0.2045 | 1.3 min elapsed, ~1.0 min left
+[13:58:22]   LoRA r=8 seed 0 epoch 2/2 step 2600/4210 (62%) loss 0.2117 | 1.4 min elapsed, ~0.9 min left
+[13:58:29]   LoRA r=8 seed 0 epoch 2/2 step 2800/4210 (67%) loss 0.1930 | 1.5 min elapsed, ~0.8 min left
+[13:58:35]   LoRA r=8 seed 0 epoch 2/2 step 3000/4210 (71%) loss 0.1935 | 1.6 min elapsed, ~0.7 min left
+[13:58:42]   LoRA r=8 seed 0 epoch 2/2 step 3200/4210 (76%) loss 0.2009 | 1.7 min elapsed, ~0.5 min left
+[13:58:48]   LoRA r=8 seed 0 epoch 2/2 step 3400/4210 (81%) loss 0.1931 | 1.8 min elapsed, ~0.4 min left
+[13:58:55]   LoRA r=8 seed 0 epoch 2/2 step 3600/4210 (86%) loss 0.1806 | 2.0 min elapsed, ~0.3 min left
+[13:59:01]   LoRA r=8 seed 0 epoch 2/2 step 3800/4210 (90%) loss 0.1928 | 2.1 min elapsed, ~0.2 min left
+[13:59:08]   LoRA r=8 seed 0 epoch 2/2 step 4000/4210 (95%) loss 0.1813 | 2.2 min elapsed, ~0.1 min left
+[13:59:14]   LoRA r=8 seed 0 epoch 2/2 step 4200/4210 (100%) loss 0.1772 | 2.3 min elapsed, ~0.0 min left
+[13:59:14]   LoRA r=8 seed 0 epoch 2/2 step 4210/4210 (100%) loss 0.1631 | 2.3 min elapsed, ~0.0 min left
+[13:59:15] E5 LoRA r=8 seed 0: 89.11% (739586 trainable parameters)
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1096.12it/s]
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: /mnt/e/linear_alg_project/svd_experiments/data/models/distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_layer_norm.weight | UNEXPECTED | 
+vocab_projector.bias    | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+vocab_transform.weight  | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+classifier.bias         | MISSING    | 
+classifier.weight       | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+pre_classifier.weight   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+[13:59:25]   LoRA r=16 seed 0 epoch 1/2 step 200/4210 (5%) loss 0.4404 | 0.1 min elapsed, ~2.3 min left
+[13:59:31]   LoRA r=16 seed 0 epoch 1/2 step 400/4210 (10%) loss 0.3103 | 0.2 min elapsed, ~2.1 min left
+[13:59:38]   LoRA r=16 seed 0 epoch 1/2 step 600/4210 (14%) loss 0.2844 | 0.3 min elapsed, ~2.0 min left
+[13:59:44]   LoRA r=16 seed 0 epoch 1/2 step 800/4210 (19%) loss 0.2695 | 0.4 min elapsed, ~1.9 min left
+[13:59:51]   LoRA r=16 seed 0 epoch 1/2 step 1000/4210 (24%) loss 0.2602 | 0.5 min elapsed, ~1.7 min left
+[13:59:57]   LoRA r=16 seed 0 epoch 1/2 step 1200/4210 (29%) loss 0.2527 | 0.7 min elapsed, ~1.6 min left
+[14:00:04]   LoRA r=16 seed 0 epoch 1/2 step 1400/4210 (33%) loss 0.2497 | 0.8 min elapsed, ~1.5 min left
+[14:00:10]   LoRA r=16 seed 0 epoch 1/2 step 1600/4210 (38%) loss 0.2351 | 0.9 min elapsed, ~1.4 min left
+[14:00:17]   LoRA r=16 seed 0 epoch 1/2 step 1800/4210 (43%) loss 0.2190 | 1.0 min elapsed, ~1.3 min left
+[14:00:23]   LoRA r=16 seed 0 epoch 1/2 step 2000/4210 (48%) loss 0.2163 | 1.1 min elapsed, ~1.2 min left
+[14:00:30]   LoRA r=16 seed 0 epoch 2/2 step 2200/4210 (52%) loss 0.2059 | 1.2 min elapsed, ~1.1 min left
+[14:00:36]   LoRA r=16 seed 0 epoch 2/2 step 2400/4210 (57%) loss 0.1884 | 1.3 min elapsed, ~1.0 min left
+[14:00:43]   LoRA r=16 seed 0 epoch 2/2 step 2600/4210 (62%) loss 0.1969 | 1.4 min elapsed, ~0.9 min left
+[14:00:49]   LoRA r=16 seed 0 epoch 2/2 step 2800/4210 (67%) loss 0.1808 | 1.5 min elapsed, ~0.8 min left
+[14:00:56]   LoRA r=16 seed 0 epoch 2/2 step 3000/4210 (71%) loss 0.1838 | 1.6 min elapsed, ~0.7 min left
+[14:01:02]   LoRA r=16 seed 0 epoch 2/2 step 3200/4210 (76%) loss 0.1849 | 1.7 min elapsed, ~0.5 min left
+[14:01:09]   LoRA r=16 seed 0 epoch 2/2 step 3400/4210 (81%) loss 0.1757 | 1.9 min elapsed, ~0.4 min left
+[14:01:15]   LoRA r=16 seed 0 epoch 2/2 step 3600/4210 (86%) loss 0.1652 | 2.0 min elapsed, ~0.3 min left
+[14:01:22]   LoRA r=16 seed 0 epoch 2/2 step 3800/4210 (90%) loss 0.1761 | 2.1 min elapsed, ~0.2 min left
+[14:01:28]   LoRA r=16 seed 0 epoch 2/2 step 4000/4210 (95%) loss 0.1687 | 2.2 min elapsed, ~0.1 min left
+[14:01:35]   LoRA r=16 seed 0 epoch 2/2 step 4200/4210 (100%) loss 0.1635 | 2.3 min elapsed, ~0.0 min left
+[14:01:35]   LoRA r=16 seed 0 epoch 2/2 step 4210/4210 (100%) loss 0.1437 | 2.3 min elapsed, ~0.0 min left
+[14:01:36] E5 LoRA r=16 seed 0: 89.68% (887042 trainable parameters)
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1125.95it/s]
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: /mnt/e/linear_alg_project/svd_experiments/data/models/distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_layer_norm.weight | UNEXPECTED | 
+vocab_projector.bias    | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+vocab_transform.weight  | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+classifier.bias         | MISSING    | 
+classifier.weight       | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+pre_classifier.weight   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+[14:01:51]   full seed 1 epoch 1/2 step 200/4210 (5%) loss 0.5044 | 0.2 min elapsed, ~4.0 min left
+[14:02:03]   full seed 1 epoch 1/2 step 400/4210 (10%) loss 0.3018 | 0.4 min elapsed, ~3.8 min left
+[14:02:14]   full seed 1 epoch 1/2 step 600/4210 (14%) loss 0.2643 | 0.6 min elapsed, ~3.6 min left
+[14:02:26]   full seed 1 epoch 1/2 step 800/4210 (19%) loss 0.2365 | 0.8 min elapsed, ~3.4 min left
+[14:02:38]   full seed 1 epoch 1/2 step 1000/4210 (24%) loss 0.2314 | 1.0 min elapsed, ~3.2 min left
+[14:02:50]   full seed 1 epoch 1/2 step 1200/4210 (29%) loss 0.2127 | 1.2 min elapsed, ~3.0 min left
+[14:03:02]   full seed 1 epoch 1/2 step 1400/4210 (33%) loss 0.1904 | 1.4 min elapsed, ~2.8 min left
+[14:03:13]   full seed 1 epoch 1/2 step 1600/4210 (38%) loss 0.1913 | 1.6 min elapsed, ~2.6 min left
+[14:03:25]   full seed 1 epoch 1/2 step 1800/4210 (43%) loss 0.1824 | 1.8 min elapsed, ~2.4 min left
+[14:03:37]   full seed 1 epoch 1/2 step 2000/4210 (48%) loss 0.1675 | 2.0 min elapsed, ~2.2 min left
+[14:03:49]   full seed 1 epoch 2/2 step 2200/4210 (52%) loss 0.1523 | 2.2 min elapsed, ~2.0 min left
+[14:04:00]   full seed 1 epoch 2/2 step 2400/4210 (57%) loss 0.1295 | 2.4 min elapsed, ~1.8 min left
+[14:04:12]   full seed 1 epoch 2/2 step 2600/4210 (62%) loss 0.1239 | 2.6 min elapsed, ~1.6 min left
+[14:04:24]   full seed 1 epoch 2/2 step 2800/4210 (67%) loss 0.1170 | 2.7 min elapsed, ~1.4 min left
+[14:04:36]   full seed 1 epoch 2/2 step 3000/4210 (71%) loss 0.1331 | 2.9 min elapsed, ~1.2 min left
+[14:04:47]   full seed 1 epoch 2/2 step 3200/4210 (76%) loss 0.1132 | 3.1 min elapsed, ~1.0 min left
+[14:04:59]   full seed 1 epoch 2/2 step 3400/4210 (81%) loss 0.1186 | 3.3 min elapsed, ~0.8 min left
+[14:05:11]   full seed 1 epoch 2/2 step 3600/4210 (86%) loss 0.0978 | 3.5 min elapsed, ~0.6 min left
+[14:05:23]   full seed 1 epoch 2/2 step 3800/4210 (90%) loss 0.1197 | 3.7 min elapsed, ~0.4 min left
+[14:05:34]   full seed 1 epoch 2/2 step 4000/4210 (95%) loss 0.1222 | 3.9 min elapsed, ~0.2 min left
+[14:05:46]   full seed 1 epoch 2/2 step 4200/4210 (100%) loss 0.1129 | 4.1 min elapsed, ~0.0 min left
+[14:05:47]   full seed 1 epoch 2/2 step 4210/4210 (100%) loss 0.1827 | 4.1 min elapsed, ~0.0 min left
+[14:05:47] E5 full fine-tuning seed 1: 90.02%
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1100.88it/s]
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: /mnt/e/linear_alg_project/svd_experiments/data/models/distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_layer_norm.weight | UNEXPECTED | 
+vocab_projector.bias    | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+vocab_transform.weight  | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+classifier.bias         | MISSING    | 
+classifier.weight       | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+pre_classifier.weight   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+[14:05:56]   LoRA r=1 seed 1 epoch 1/2 step 200/4210 (5%) loss 0.4829 | 0.1 min elapsed, ~2.2 min left
+[14:06:02]   LoRA r=1 seed 1 epoch 1/2 step 400/4210 (10%) loss 0.3268 | 0.2 min elapsed, ~2.1 min left
+[14:06:09]   LoRA r=1 seed 1 epoch 1/2 step 600/4210 (14%) loss 0.3047 | 0.3 min elapsed, ~2.0 min left
+[14:06:15]   LoRA r=1 seed 1 epoch 1/2 step 800/4210 (19%) loss 0.2964 | 0.4 min elapsed, ~1.8 min left
+[14:06:21]   LoRA r=1 seed 1 epoch 1/2 step 1000/4210 (24%) loss 0.2929 | 0.5 min elapsed, ~1.7 min left
+[14:06:28]   LoRA r=1 seed 1 epoch 1/2 step 1200/4210 (29%) loss 0.2837 | 0.7 min elapsed, ~1.6 min left
+[14:06:34]   LoRA r=1 seed 1 epoch 1/2 step 1400/4210 (33%) loss 0.2568 | 0.8 min elapsed, ~1.5 min left
+[14:06:41]   LoRA r=1 seed 1 epoch 1/2 step 1600/4210 (38%) loss 0.2641 | 0.9 min elapsed, ~1.4 min left
+[14:06:47]   LoRA r=1 seed 1 epoch 1/2 step 1800/4210 (43%) loss 0.2617 | 1.0 min elapsed, ~1.3 min left
+[14:06:54]   LoRA r=1 seed 1 epoch 1/2 step 2000/4210 (48%) loss 0.2517 | 1.1 min elapsed, ~1.2 min left
+[14:07:00]   LoRA r=1 seed 1 epoch 2/2 step 2200/4210 (52%) loss 0.2602 | 1.2 min elapsed, ~1.1 min left
+[14:07:07]   LoRA r=1 seed 1 epoch 2/2 step 2400/4210 (57%) loss 0.2500 | 1.3 min elapsed, ~1.0 min left
+[14:07:13]   LoRA r=1 seed 1 epoch 2/2 step 2600/4210 (62%) loss 0.2291 | 1.4 min elapsed, ~0.9 min left
+[14:07:20]   LoRA r=1 seed 1 epoch 2/2 step 2800/4210 (67%) loss 0.2372 | 1.5 min elapsed, ~0.8 min left
+[14:07:26]   LoRA r=1 seed 1 epoch 2/2 step 3000/4210 (71%) loss 0.2501 | 1.6 min elapsed, ~0.7 min left
+[14:07:32]   LoRA r=1 seed 1 epoch 2/2 step 3200/4210 (76%) loss 0.2274 | 1.7 min elapsed, ~0.5 min left
+[14:07:39]   LoRA r=1 seed 1 epoch 2/2 step 3400/4210 (81%) loss 0.2320 | 1.8 min elapsed, ~0.4 min left
+[14:07:45]   LoRA r=1 seed 1 epoch 2/2 step 3600/4210 (86%) loss 0.2266 | 1.9 min elapsed, ~0.3 min left
+[14:07:51]   LoRA r=1 seed 1 epoch 2/2 step 3800/4210 (90%) loss 0.2325 | 2.0 min elapsed, ~0.2 min left
+[14:07:57]   LoRA r=1 seed 1 epoch 2/2 step 4000/4210 (95%) loss 0.2322 | 2.1 min elapsed, ~0.1 min left
+[14:08:04]   LoRA r=1 seed 1 epoch 2/2 step 4200/4210 (100%) loss 0.2297 | 2.2 min elapsed, ~0.0 min left
+[14:08:04]   LoRA r=1 seed 1 epoch 2/2 step 4210/4210 (100%) loss 0.2730 | 2.3 min elapsed, ~0.0 min left
+[14:08:05] E5 LoRA r=1 seed 1: 89.11% (610562 trainable parameters)
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1126.81it/s]
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: /mnt/e/linear_alg_project/svd_experiments/data/models/distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_layer_norm.weight | UNEXPECTED | 
+vocab_projector.bias    | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+vocab_transform.weight  | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+classifier.bias         | MISSING    | 
+classifier.weight       | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+pre_classifier.weight   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+[14:08:13]   LoRA r=2 seed 1 epoch 1/2 step 200/4210 (5%) loss 0.4701 | 0.1 min elapsed, ~2.3 min left
+[14:08:20]   LoRA r=2 seed 1 epoch 1/2 step 400/4210 (10%) loss 0.3206 | 0.2 min elapsed, ~2.1 min left
+[14:08:26]   LoRA r=2 seed 1 epoch 1/2 step 600/4210 (14%) loss 0.2985 | 0.3 min elapsed, ~2.0 min left
+[14:08:33]   LoRA r=2 seed 1 epoch 1/2 step 800/4210 (19%) loss 0.2899 | 0.4 min elapsed, ~1.9 min left
+[14:08:39]   LoRA r=2 seed 1 epoch 1/2 step 1000/4210 (24%) loss 0.2862 | 0.5 min elapsed, ~1.8 min left
+[14:08:46]   LoRA r=2 seed 1 epoch 1/2 step 1200/4210 (29%) loss 0.2766 | 0.7 min elapsed, ~1.6 min left
+[14:08:52]   LoRA r=2 seed 1 epoch 1/2 step 1400/4210 (33%) loss 0.2500 | 0.8 min elapsed, ~1.5 min left
+[14:08:59]   LoRA r=2 seed 1 epoch 1/2 step 1600/4210 (38%) loss 0.2590 | 0.9 min elapsed, ~1.4 min left
+[14:09:05]   LoRA r=2 seed 1 epoch 1/2 step 1800/4210 (43%) loss 0.2542 | 1.0 min elapsed, ~1.3 min left
+[14:09:12]   LoRA r=2 seed 1 epoch 1/2 step 2000/4210 (48%) loss 0.2443 | 1.1 min elapsed, ~1.2 min left
+[14:09:18]   LoRA r=2 seed 1 epoch 2/2 step 2200/4210 (52%) loss 0.2509 | 1.2 min elapsed, ~1.1 min left
+[14:09:24]   LoRA r=2 seed 1 epoch 2/2 step 2400/4210 (57%) loss 0.2403 | 1.3 min elapsed, ~1.0 min left
+[14:09:31]   LoRA r=2 seed 1 epoch 2/2 step 2600/4210 (62%) loss 0.2201 | 1.4 min elapsed, ~0.9 min left
+[14:09:37]   LoRA r=2 seed 1 epoch 2/2 step 2800/4210 (67%) loss 0.2251 | 1.5 min elapsed, ~0.8 min left
+[14:09:43]   LoRA r=2 seed 1 epoch 2/2 step 3000/4210 (71%) loss 0.2394 | 1.6 min elapsed, ~0.7 min left
+[14:09:50]   LoRA r=2 seed 1 epoch 2/2 step 3200/4210 (76%) loss 0.2174 | 1.7 min elapsed, ~0.5 min left
+[14:09:56]   LoRA r=2 seed 1 epoch 2/2 step 3400/4210 (81%) loss 0.2207 | 1.8 min elapsed, ~0.4 min left
+[14:10:02]   LoRA r=2 seed 1 epoch 2/2 step 3600/4210 (86%) loss 0.2134 | 1.9 min elapsed, ~0.3 min left
+[14:10:09]   LoRA r=2 seed 1 epoch 2/2 step 3800/4210 (90%) loss 0.2213 | 2.0 min elapsed, ~0.2 min left
+[14:10:15]   LoRA r=2 seed 1 epoch 2/2 step 4000/4210 (95%) loss 0.2201 | 2.1 min elapsed, ~0.1 min left
+[14:10:21]   LoRA r=2 seed 1 epoch 2/2 step 4200/4210 (100%) loss 0.2170 | 2.2 min elapsed, ~0.0 min left
+[14:10:22]   LoRA r=2 seed 1 epoch 2/2 step 4210/4210 (100%) loss 0.2639 | 2.3 min elapsed, ~0.0 min left
+[14:10:22] E5 LoRA r=2 seed 1: 89.68% (628994 trainable parameters)
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1199.92it/s]
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: /mnt/e/linear_alg_project/svd_experiments/data/models/distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_layer_norm.weight | UNEXPECTED | 
+vocab_projector.bias    | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+vocab_transform.weight  | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+classifier.bias         | MISSING    | 
+classifier.weight       | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+pre_classifier.weight   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+[14:10:30]   LoRA r=4 seed 1 epoch 1/2 step 200/4210 (5%) loss 0.4602 | 0.1 min elapsed, ~2.2 min left
+[14:10:37]   LoRA r=4 seed 1 epoch 1/2 step 400/4210 (10%) loss 0.3166 | 0.2 min elapsed, ~2.1 min left
+[14:10:43]   LoRA r=4 seed 1 epoch 1/2 step 600/4210 (14%) loss 0.2943 | 0.3 min elapsed, ~1.9 min left
+[14:10:49]   LoRA r=4 seed 1 epoch 1/2 step 800/4210 (19%) loss 0.2828 | 0.4 min elapsed, ~1.8 min left
+[14:10:56]   LoRA r=4 seed 1 epoch 1/2 step 1000/4210 (24%) loss 0.2804 | 0.5 min elapsed, ~1.7 min left
+[14:11:02]   LoRA r=4 seed 1 epoch 1/2 step 1200/4210 (29%) loss 0.2699 | 0.6 min elapsed, ~1.6 min left
+[14:11:08]   LoRA r=4 seed 1 epoch 1/2 step 1400/4210 (33%) loss 0.2429 | 0.7 min elapsed, ~1.5 min left
+[14:11:15]   LoRA r=4 seed 1 epoch 1/2 step 1600/4210 (38%) loss 0.2520 | 0.9 min elapsed, ~1.4 min left
+[14:11:21]   LoRA r=4 seed 1 epoch 1/2 step 1800/4210 (43%) loss 0.2463 | 1.0 min elapsed, ~1.3 min left
+[14:11:28]   LoRA r=4 seed 1 epoch 1/2 step 2000/4210 (48%) loss 0.2359 | 1.1 min elapsed, ~1.2 min left
+[14:11:34]   LoRA r=4 seed 1 epoch 2/2 step 2200/4210 (52%) loss 0.2413 | 1.2 min elapsed, ~1.1 min left
+[14:11:40]   LoRA r=4 seed 1 epoch 2/2 step 2400/4210 (57%) loss 0.2302 | 1.3 min elapsed, ~1.0 min left
+[14:11:47]   LoRA r=4 seed 1 epoch 2/2 step 2600/4210 (62%) loss 0.2104 | 1.4 min elapsed, ~0.9 min left
+[14:11:53]   LoRA r=4 seed 1 epoch 2/2 step 2800/4210 (67%) loss 0.2128 | 1.5 min elapsed, ~0.7 min left
+[14:12:00]   LoRA r=4 seed 1 epoch 2/2 step 3000/4210 (71%) loss 0.2280 | 1.6 min elapsed, ~0.6 min left
+[14:12:06]   LoRA r=4 seed 1 epoch 2/2 step 3200/4210 (76%) loss 0.2056 | 1.7 min elapsed, ~0.5 min left
+[14:12:13]   LoRA r=4 seed 1 epoch 2/2 step 3400/4210 (81%) loss 0.2091 | 1.8 min elapsed, ~0.4 min left
+[14:12:19]   LoRA r=4 seed 1 epoch 2/2 step 3600/4210 (86%) loss 0.2010 | 1.9 min elapsed, ~0.3 min left
+[14:12:25]   LoRA r=4 seed 1 epoch 2/2 step 3800/4210 (90%) loss 0.2083 | 2.0 min elapsed, ~0.2 min left
+[14:12:32]   LoRA r=4 seed 1 epoch 2/2 step 4000/4210 (95%) loss 0.2092 | 2.1 min elapsed, ~0.1 min left
+[14:12:38]   LoRA r=4 seed 1 epoch 2/2 step 4200/4210 (100%) loss 0.2052 | 2.2 min elapsed, ~0.0 min left
+[14:12:39]   LoRA r=4 seed 1 epoch 2/2 step 4210/4210 (100%) loss 0.2539 | 2.2 min elapsed, ~0.0 min left
+[14:12:39] E5 LoRA r=4 seed 1: 89.33% (665858 trainable parameters)
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1146.96it/s]
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: /mnt/e/linear_alg_project/svd_experiments/data/models/distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_layer_norm.weight | UNEXPECTED | 
+vocab_projector.bias    | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+vocab_transform.weight  | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+classifier.bias         | MISSING    | 
+classifier.weight       | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+pre_classifier.weight   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+[14:12:47]   LoRA r=8 seed 1 epoch 1/2 step 200/4210 (5%) loss 0.4466 | 0.1 min elapsed, ~2.2 min left
+[14:12:54]   LoRA r=8 seed 1 epoch 1/2 step 400/4210 (10%) loss 0.3143 | 0.2 min elapsed, ~2.1 min left
+[14:13:00]   LoRA r=8 seed 1 epoch 1/2 step 600/4210 (14%) loss 0.2918 | 0.3 min elapsed, ~1.9 min left
+[14:13:06]   LoRA r=8 seed 1 epoch 1/2 step 800/4210 (19%) loss 0.2785 | 0.4 min elapsed, ~1.8 min left
+[14:13:13]   LoRA r=8 seed 1 epoch 1/2 step 1000/4210 (24%) loss 0.2746 | 0.5 min elapsed, ~1.7 min left
+[14:13:19]   LoRA r=8 seed 1 epoch 1/2 step 1200/4210 (29%) loss 0.2632 | 0.6 min elapsed, ~1.6 min left
+[14:13:26]   LoRA r=8 seed 1 epoch 1/2 step 1400/4210 (33%) loss 0.2383 | 0.7 min elapsed, ~1.5 min left
+[14:13:32]   LoRA r=8 seed 1 epoch 1/2 step 1600/4210 (38%) loss 0.2457 | 0.9 min elapsed, ~1.4 min left
+[14:13:39]   LoRA r=8 seed 1 epoch 1/2 step 1800/4210 (43%) loss 0.2376 | 1.0 min elapsed, ~1.3 min left
+[14:13:45]   LoRA r=8 seed 1 epoch 1/2 step 2000/4210 (48%) loss 0.2274 | 1.1 min elapsed, ~1.2 min left
+[14:13:52]   LoRA r=8 seed 1 epoch 2/2 step 2200/4210 (52%) loss 0.2274 | 1.2 min elapsed, ~1.1 min left
+[14:13:58]   LoRA r=8 seed 1 epoch 2/2 step 2400/4210 (57%) loss 0.2137 | 1.3 min elapsed, ~1.0 min left
+[14:14:05]   LoRA r=8 seed 1 epoch 2/2 step 2600/4210 (62%) loss 0.1964 | 1.4 min elapsed, ~0.9 min left
+[14:14:11]   LoRA r=8 seed 1 epoch 2/2 step 2800/4210 (67%) loss 0.1962 | 1.5 min elapsed, ~0.8 min left
+[14:14:17]   LoRA r=8 seed 1 epoch 2/2 step 3000/4210 (71%) loss 0.2118 | 1.6 min elapsed, ~0.6 min left
+[14:14:24]   LoRA r=8 seed 1 epoch 2/2 step 3200/4210 (76%) loss 0.1940 | 1.7 min elapsed, ~0.5 min left
+[14:14:30]   LoRA r=8 seed 1 epoch 2/2 step 3400/4210 (81%) loss 0.1940 | 1.8 min elapsed, ~0.4 min left
+[14:14:37]   LoRA r=8 seed 1 epoch 2/2 step 3600/4210 (86%) loss 0.1813 | 1.9 min elapsed, ~0.3 min left
+[14:14:43]   LoRA r=8 seed 1 epoch 2/2 step 3800/4210 (90%) loss 0.1949 | 2.0 min elapsed, ~0.2 min left
+[14:14:50]   LoRA r=8 seed 1 epoch 2/2 step 4000/4210 (95%) loss 0.1947 | 2.1 min elapsed, ~0.1 min left
+[14:14:56]   LoRA r=8 seed 1 epoch 2/2 step 4200/4210 (100%) loss 0.1861 | 2.3 min elapsed, ~0.0 min left
+[14:14:57]   LoRA r=8 seed 1 epoch 2/2 step 4210/4210 (100%) loss 0.2412 | 2.3 min elapsed, ~0.0 min left
+[14:14:57] E5 LoRA r=8 seed 1: 90.48% (739586 trainable parameters)
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1109.32it/s]
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: /mnt/e/linear_alg_project/svd_experiments/data/models/distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_layer_norm.weight | UNEXPECTED | 
+vocab_projector.bias    | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+vocab_transform.weight  | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+classifier.bias         | MISSING    | 
+classifier.weight       | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+pre_classifier.weight   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+[14:15:05]   LoRA r=16 seed 1 epoch 1/2 step 200/4210 (5%) loss 0.4397 | 0.1 min elapsed, ~2.2 min left
+[14:15:12]   LoRA r=16 seed 1 epoch 1/2 step 400/4210 (10%) loss 0.3138 | 0.2 min elapsed, ~2.1 min left
+[14:15:18]   LoRA r=16 seed 1 epoch 1/2 step 600/4210 (14%) loss 0.2867 | 0.3 min elapsed, ~2.0 min left
+[14:15:25]   LoRA r=16 seed 1 epoch 1/2 step 800/4210 (19%) loss 0.2706 | 0.4 min elapsed, ~1.9 min left
+[14:15:31]   LoRA r=16 seed 1 epoch 1/2 step 1000/4210 (24%) loss 0.2678 | 0.5 min elapsed, ~1.7 min left
+[14:15:38]   LoRA r=16 seed 1 epoch 1/2 step 1200/4210 (29%) loss 0.2538 | 0.7 min elapsed, ~1.6 min left
+[14:15:45]   LoRA r=16 seed 1 epoch 1/2 step 1400/4210 (33%) loss 0.2297 | 0.8 min elapsed, ~1.5 min left
+[14:15:51]   LoRA r=16 seed 1 epoch 1/2 step 1600/4210 (38%) loss 0.2364 | 0.9 min elapsed, ~1.4 min left
+[14:15:57]   LoRA r=16 seed 1 epoch 1/2 step 1800/4210 (43%) loss 0.2272 | 1.0 min elapsed, ~1.3 min left
+[14:16:04]   LoRA r=16 seed 1 epoch 1/2 step 2000/4210 (48%) loss 0.2138 | 1.1 min elapsed, ~1.2 min left
+[14:16:11]   LoRA r=16 seed 1 epoch 2/2 step 2200/4210 (52%) loss 0.2146 | 1.2 min elapsed, ~1.1 min left
+[14:16:17]   LoRA r=16 seed 1 epoch 2/2 step 2400/4210 (57%) loss 0.1978 | 1.3 min elapsed, ~1.0 min left
+[14:16:24]   LoRA r=16 seed 1 epoch 2/2 step 2600/4210 (62%) loss 0.1806 | 1.4 min elapsed, ~0.9 min left
+[14:16:30]   LoRA r=16 seed 1 epoch 2/2 step 2800/4210 (67%) loss 0.1773 | 1.5 min elapsed, ~0.8 min left
+[14:16:36]   LoRA r=16 seed 1 epoch 2/2 step 3000/4210 (71%) loss 0.1906 | 1.6 min elapsed, ~0.7 min left
+[14:16:43]   LoRA r=16 seed 1 epoch 2/2 step 3200/4210 (76%) loss 0.1710 | 1.7 min elapsed, ~0.5 min left
+[14:16:50]   LoRA r=16 seed 1 epoch 2/2 step 3400/4210 (81%) loss 0.1759 | 1.8 min elapsed, ~0.4 min left
+[14:16:56]   LoRA r=16 seed 1 epoch 2/2 step 3600/4210 (86%) loss 0.1577 | 2.0 min elapsed, ~0.3 min left
+[14:17:03]   LoRA r=16 seed 1 epoch 2/2 step 3800/4210 (90%) loss 0.1739 | 2.1 min elapsed, ~0.2 min left
+[14:17:09]   LoRA r=16 seed 1 epoch 2/2 step 4000/4210 (95%) loss 0.1735 | 2.2 min elapsed, ~0.1 min left
+[14:17:16]   LoRA r=16 seed 1 epoch 2/2 step 4200/4210 (100%) loss 0.1665 | 2.3 min elapsed, ~0.0 min left
+[14:17:16]   LoRA r=16 seed 1 epoch 2/2 step 4210/4210 (100%) loss 0.2353 | 2.3 min elapsed, ~0.0 min left
+[14:17:16] E5 LoRA r=16 seed 1: 90.25% (887042 trainable parameters)
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1099.97it/s]
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: /mnt/e/linear_alg_project/svd_experiments/data/models/distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_layer_norm.weight | UNEXPECTED | 
+vocab_projector.bias    | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+vocab_transform.weight  | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+classifier.bias         | MISSING    | 
+classifier.weight       | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+pre_classifier.weight   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+[14:17:30]   full seed 2 epoch 1/2 step 200/4210 (5%) loss 0.5354 | 0.2 min elapsed, ~3.9 min left
+[14:17:42]   full seed 2 epoch 1/2 step 400/4210 (10%) loss 0.2971 | 0.4 min elapsed, ~3.7 min left
+[14:17:53]   full seed 2 epoch 1/2 step 600/4210 (14%) loss 0.2516 | 0.6 min elapsed, ~3.5 min left
+[14:18:05]   full seed 2 epoch 1/2 step 800/4210 (19%) loss 0.2392 | 0.8 min elapsed, ~3.3 min left
+[14:18:17]   full seed 2 epoch 1/2 step 1000/4210 (24%) loss 0.2140 | 1.0 min elapsed, ~3.1 min left
+[14:18:28]   full seed 2 epoch 1/2 step 1200/4210 (29%) loss 0.2052 | 1.2 min elapsed, ~2.9 min left
+[14:18:40]   full seed 2 epoch 1/2 step 1400/4210 (33%) loss 0.1991 | 1.4 min elapsed, ~2.7 min left
+[14:18:52]   full seed 2 epoch 1/2 step 1600/4210 (38%) loss 0.1812 | 1.6 min elapsed, ~2.5 min left
+[14:19:04]   full seed 2 epoch 1/2 step 1800/4210 (43%) loss 0.1853 | 1.8 min elapsed, ~2.4 min left
+[14:19:15]   full seed 2 epoch 1/2 step 2000/4210 (48%) loss 0.1835 | 2.0 min elapsed, ~2.2 min left
+[14:19:27]   full seed 2 epoch 2/2 step 2200/4210 (52%) loss 0.1448 | 2.1 min elapsed, ~2.0 min left
+[14:19:39]   full seed 2 epoch 2/2 step 2400/4210 (57%) loss 0.1251 | 2.3 min elapsed, ~1.8 min left
+[14:19:50]   full seed 2 epoch 2/2 step 2600/4210 (62%) loss 0.1118 | 2.5 min elapsed, ~1.6 min left
+[14:20:02]   full seed 2 epoch 2/2 step 2800/4210 (67%) loss 0.1137 | 2.7 min elapsed, ~1.4 min left
+[14:20:14]   full seed 2 epoch 2/2 step 3000/4210 (71%) loss 0.1224 | 2.9 min elapsed, ~1.2 min left
+[14:20:26]   full seed 2 epoch 2/2 step 3200/4210 (76%) loss 0.1182 | 3.1 min elapsed, ~1.0 min left
+[14:20:37]   full seed 2 epoch 2/2 step 3400/4210 (81%) loss 0.1163 | 3.3 min elapsed, ~0.8 min left
+[14:20:49]   full seed 2 epoch 2/2 step 3600/4210 (86%) loss 0.1165 | 3.5 min elapsed, ~0.6 min left
+[14:21:01]   full seed 2 epoch 2/2 step 3800/4210 (90%) loss 0.1186 | 3.7 min elapsed, ~0.4 min left
+[14:21:12]   full seed 2 epoch 2/2 step 4000/4210 (95%) loss 0.1101 | 3.9 min elapsed, ~0.2 min left
+[14:21:24]   full seed 2 epoch 2/2 step 4200/4210 (100%) loss 0.1154 | 4.1 min elapsed, ~0.0 min left
+[14:21:25]   full seed 2 epoch 2/2 step 4210/4210 (100%) loss 0.1256 | 4.1 min elapsed, ~0.0 min left
+[14:21:25] E5 full fine-tuning seed 2: 90.25%
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1131.36it/s]
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: /mnt/e/linear_alg_project/svd_experiments/data/models/distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_layer_norm.weight | UNEXPECTED | 
+vocab_projector.bias    | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+vocab_transform.weight  | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+classifier.bias         | MISSING    | 
+classifier.weight       | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+pre_classifier.weight   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+[14:21:34]   LoRA r=1 seed 2 epoch 1/2 step 200/4210 (5%) loss 0.4963 | 0.1 min elapsed, ~2.2 min left
+[14:21:40]   LoRA r=1 seed 2 epoch 1/2 step 400/4210 (10%) loss 0.3243 | 0.2 min elapsed, ~2.1 min left
+[14:21:47]   LoRA r=1 seed 2 epoch 1/2 step 600/4210 (14%) loss 0.2950 | 0.3 min elapsed, ~2.0 min left
+[14:21:53]   LoRA r=1 seed 2 epoch 1/2 step 800/4210 (19%) loss 0.2979 | 0.4 min elapsed, ~1.8 min left
+[14:21:59]   LoRA r=1 seed 2 epoch 1/2 step 1000/4210 (24%) loss 0.2745 | 0.5 min elapsed, ~1.7 min left
+[14:22:06]   LoRA r=1 seed 2 epoch 1/2 step 1200/4210 (29%) loss 0.2787 | 0.6 min elapsed, ~1.6 min left
+[14:22:12]   LoRA r=1 seed 2 epoch 1/2 step 1400/4210 (33%) loss 0.2738 | 0.8 min elapsed, ~1.5 min left
+[14:22:18]   LoRA r=1 seed 2 epoch 1/2 step 1600/4210 (38%) loss 0.2700 | 0.9 min elapsed, ~1.4 min left
+[14:22:25]   LoRA r=1 seed 2 epoch 1/2 step 1800/4210 (43%) loss 0.2648 | 1.0 min elapsed, ~1.3 min left
+[14:22:31]   LoRA r=1 seed 2 epoch 1/2 step 2000/4210 (48%) loss 0.2634 | 1.1 min elapsed, ~1.2 min left
+[14:22:38]   LoRA r=1 seed 2 epoch 2/2 step 2200/4210 (52%) loss 0.2516 | 1.2 min elapsed, ~1.1 min left
+[14:22:44]   LoRA r=1 seed 2 epoch 2/2 step 2400/4210 (57%) loss 0.2528 | 1.3 min elapsed, ~1.0 min left
+[14:22:51]   LoRA r=1 seed 2 epoch 2/2 step 2600/4210 (62%) loss 0.2334 | 1.4 min elapsed, ~0.9 min left
+[14:22:57]   LoRA r=1 seed 2 epoch 2/2 step 2800/4210 (67%) loss 0.2362 | 1.5 min elapsed, ~0.8 min left
+[14:23:03]   LoRA r=1 seed 2 epoch 2/2 step 3000/4210 (71%) loss 0.2355 | 1.6 min elapsed, ~0.6 min left
+[14:23:10]   LoRA r=1 seed 2 epoch 2/2 step 3200/4210 (76%) loss 0.2293 | 1.7 min elapsed, ~0.5 min left
+[14:23:16]   LoRA r=1 seed 2 epoch 2/2 step 3400/4210 (81%) loss 0.2293 | 1.8 min elapsed, ~0.4 min left
+[14:23:22]   LoRA r=1 seed 2 epoch 2/2 step 3600/4210 (86%) loss 0.2349 | 1.9 min elapsed, ~0.3 min left
+[14:23:29]   LoRA r=1 seed 2 epoch 2/2 step 3800/4210 (90%) loss 0.2309 | 2.0 min elapsed, ~0.2 min left
+[14:23:35]   LoRA r=1 seed 2 epoch 2/2 step 4000/4210 (95%) loss 0.2314 | 2.1 min elapsed, ~0.1 min left
+[14:23:42]   LoRA r=1 seed 2 epoch 2/2 step 4200/4210 (100%) loss 0.2280 | 2.2 min elapsed, ~0.0 min left
+[14:23:42]   LoRA r=1 seed 2 epoch 2/2 step 4210/4210 (100%) loss 0.2711 | 2.3 min elapsed, ~0.0 min left
+[14:23:42] E5 LoRA r=1 seed 2: 89.11% (610562 trainable parameters)
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1149.07it/s]
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: /mnt/e/linear_alg_project/svd_experiments/data/models/distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_layer_norm.weight | UNEXPECTED | 
+vocab_projector.bias    | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+vocab_transform.weight  | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+classifier.bias         | MISSING    | 
+classifier.weight       | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+pre_classifier.weight   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+[14:23:51]   LoRA r=2 seed 2 epoch 1/2 step 200/4210 (5%) loss 0.4807 | 0.1 min elapsed, ~2.2 min left
+[14:23:57]   LoRA r=2 seed 2 epoch 1/2 step 400/4210 (10%) loss 0.3191 | 0.2 min elapsed, ~2.1 min left
+[14:24:04]   LoRA r=2 seed 2 epoch 1/2 step 600/4210 (14%) loss 0.2902 | 0.3 min elapsed, ~2.0 min left
+[14:24:10]   LoRA r=2 seed 2 epoch 1/2 step 800/4210 (19%) loss 0.2921 | 0.4 min elapsed, ~1.9 min left
+[14:24:17]   LoRA r=2 seed 2 epoch 1/2 step 1000/4210 (24%) loss 0.2707 | 0.5 min elapsed, ~1.7 min left
+[14:24:23]   LoRA r=2 seed 2 epoch 1/2 step 1200/4210 (29%) loss 0.2711 | 0.6 min elapsed, ~1.6 min left
+[14:24:30]   LoRA r=2 seed 2 epoch 1/2 step 1400/4210 (33%) loss 0.2676 | 0.8 min elapsed, ~1.5 min left
+[14:24:36]   LoRA r=2 seed 2 epoch 1/2 step 1600/4210 (38%) loss 0.2636 | 0.9 min elapsed, ~1.4 min left
+[14:24:43]   LoRA r=2 seed 2 epoch 1/2 step 1800/4210 (43%) loss 0.2573 | 1.0 min elapsed, ~1.3 min left
+[14:24:49]   LoRA r=2 seed 2 epoch 1/2 step 2000/4210 (48%) loss 0.2577 | 1.1 min elapsed, ~1.2 min left
+[14:24:56]   LoRA r=2 seed 2 epoch 2/2 step 2200/4210 (52%) loss 0.2417 | 1.2 min elapsed, ~1.1 min left
+[14:25:02]   LoRA r=2 seed 2 epoch 2/2 step 2400/4210 (57%) loss 0.2428 | 1.3 min elapsed, ~1.0 min left
+[14:25:09]   LoRA r=2 seed 2 epoch 2/2 step 2600/4210 (62%) loss 0.2243 | 1.4 min elapsed, ~0.9 min left
+[14:25:15]   LoRA r=2 seed 2 epoch 2/2 step 2800/4210 (67%) loss 0.2260 | 1.5 min elapsed, ~0.8 min left
+[14:25:22]   LoRA r=2 seed 2 epoch 2/2 step 3000/4210 (71%) loss 0.2238 | 1.6 min elapsed, ~0.7 min left
+[14:25:28]   LoRA r=2 seed 2 epoch 2/2 step 3200/4210 (76%) loss 0.2186 | 1.7 min elapsed, ~0.5 min left
+[14:25:35]   LoRA r=2 seed 2 epoch 2/2 step 3400/4210 (81%) loss 0.2204 | 1.8 min elapsed, ~0.4 min left
+[14:25:41]   LoRA r=2 seed 2 epoch 2/2 step 3600/4210 (86%) loss 0.2236 | 1.9 min elapsed, ~0.3 min left
+[14:25:48]   LoRA r=2 seed 2 epoch 2/2 step 3800/4210 (90%) loss 0.2213 | 2.1 min elapsed, ~0.2 min left
+[14:25:54]   LoRA r=2 seed 2 epoch 2/2 step 4000/4210 (95%) loss 0.2206 | 2.2 min elapsed, ~0.1 min left
+[14:26:01]   LoRA r=2 seed 2 epoch 2/2 step 4200/4210 (100%) loss 0.2179 | 2.3 min elapsed, ~0.0 min left
+[14:26:01]   LoRA r=2 seed 2 epoch 2/2 step 4210/4210 (100%) loss 0.2445 | 2.3 min elapsed, ~0.0 min left
+[14:26:01] E5 LoRA r=2 seed 2: 89.33% (628994 trainable parameters)
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1140.84it/s]
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: /mnt/e/linear_alg_project/svd_experiments/data/models/distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_layer_norm.weight | UNEXPECTED | 
+vocab_projector.bias    | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+vocab_transform.weight  | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+classifier.bias         | MISSING    | 
+classifier.weight       | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+pre_classifier.weight   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+[14:26:10]   LoRA r=4 seed 2 epoch 1/2 step 200/4210 (5%) loss 0.4717 | 0.1 min elapsed, ~2.2 min left
+[14:26:16]   LoRA r=4 seed 2 epoch 1/2 step 400/4210 (10%) loss 0.3119 | 0.2 min elapsed, ~2.1 min left
+[14:26:23]   LoRA r=4 seed 2 epoch 1/2 step 600/4210 (14%) loss 0.2820 | 0.3 min elapsed, ~2.0 min left
+[14:26:29]   LoRA r=4 seed 2 epoch 1/2 step 800/4210 (19%) loss 0.2875 | 0.4 min elapsed, ~1.9 min left
+[14:26:35]   LoRA r=4 seed 2 epoch 1/2 step 1000/4210 (24%) loss 0.2653 | 0.5 min elapsed, ~1.7 min left
+[14:26:42]   LoRA r=4 seed 2 epoch 1/2 step 1200/4210 (29%) loss 0.2662 | 0.7 min elapsed, ~1.6 min left
+[14:26:48]   LoRA r=4 seed 2 epoch 1/2 step 1400/4210 (33%) loss 0.2584 | 0.8 min elapsed, ~1.5 min left
+[14:26:55]   LoRA r=4 seed 2 epoch 1/2 step 1600/4210 (38%) loss 0.2540 | 0.9 min elapsed, ~1.4 min left
+[14:27:01]   LoRA r=4 seed 2 epoch 1/2 step 1800/4210 (43%) loss 0.2509 | 1.0 min elapsed, ~1.3 min left
+[14:27:08]   LoRA r=4 seed 2 epoch 1/2 step 2000/4210 (48%) loss 0.2518 | 1.1 min elapsed, ~1.2 min left
+[14:27:14]   LoRA r=4 seed 2 epoch 2/2 step 2200/4210 (52%) loss 0.2356 | 1.2 min elapsed, ~1.1 min left
+[14:27:21]   LoRA r=4 seed 2 epoch 2/2 step 2400/4210 (57%) loss 0.2306 | 1.3 min elapsed, ~1.0 min left
+[14:27:27]   LoRA r=4 seed 2 epoch 2/2 step 2600/4210 (62%) loss 0.2120 | 1.4 min elapsed, ~0.9 min left
+[14:27:34]   LoRA r=4 seed 2 epoch 2/2 step 2800/4210 (67%) loss 0.2152 | 1.5 min elapsed, ~0.8 min left
+[14:27:40]   LoRA r=4 seed 2 epoch 2/2 step 3000/4210 (71%) loss 0.2156 | 1.6 min elapsed, ~0.7 min left
+[14:27:47]   LoRA r=4 seed 2 epoch 2/2 step 3200/4210 (76%) loss 0.2066 | 1.7 min elapsed, ~0.5 min left
+[14:27:53]   LoRA r=4 seed 2 epoch 2/2 step 3400/4210 (81%) loss 0.2114 | 1.8 min elapsed, ~0.4 min left
+[14:28:00]   LoRA r=4 seed 2 epoch 2/2 step 3600/4210 (86%) loss 0.2110 | 1.9 min elapsed, ~0.3 min left
+[14:28:06]   LoRA r=4 seed 2 epoch 2/2 step 3800/4210 (90%) loss 0.2102 | 2.1 min elapsed, ~0.2 min left
+[14:28:13]   LoRA r=4 seed 2 epoch 2/2 step 4000/4210 (95%) loss 0.2064 | 2.2 min elapsed, ~0.1 min left
+[14:28:19]   LoRA r=4 seed 2 epoch 2/2 step 4200/4210 (100%) loss 0.2054 | 2.3 min elapsed, ~0.0 min left
+[14:28:20]   LoRA r=4 seed 2 epoch 2/2 step 4210/4210 (100%) loss 0.2473 | 2.3 min elapsed, ~0.0 min left
+[14:28:20] E5 LoRA r=4 seed 2: 89.79% (665858 trainable parameters)
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1107.71it/s]
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: /mnt/e/linear_alg_project/svd_experiments/data/models/distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_layer_norm.weight | UNEXPECTED | 
+vocab_projector.bias    | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+vocab_transform.weight  | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+classifier.bias         | MISSING    | 
+classifier.weight       | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+pre_classifier.weight   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+[14:28:29]   LoRA r=8 seed 2 epoch 1/2 step 200/4210 (5%) loss 0.4640 | 0.1 min elapsed, ~2.2 min left
+[14:28:35]   LoRA r=8 seed 2 epoch 1/2 step 400/4210 (10%) loss 0.3089 | 0.2 min elapsed, ~2.1 min left
+[14:28:42]   LoRA r=8 seed 2 epoch 1/2 step 600/4210 (14%) loss 0.2768 | 0.3 min elapsed, ~2.0 min left
+[14:28:48]   LoRA r=8 seed 2 epoch 1/2 step 800/4210 (19%) loss 0.2819 | 0.4 min elapsed, ~1.9 min left
+[14:28:55]   LoRA r=8 seed 2 epoch 1/2 step 1000/4210 (24%) loss 0.2594 | 0.5 min elapsed, ~1.8 min left
+[14:29:01]   LoRA r=8 seed 2 epoch 1/2 step 1200/4210 (29%) loss 0.2582 | 0.7 min elapsed, ~1.7 min left
+[14:29:08]   LoRA r=8 seed 2 epoch 1/2 step 1400/4210 (33%) loss 0.2507 | 0.8 min elapsed, ~1.5 min left
+[14:29:14]   LoRA r=8 seed 2 epoch 1/2 step 1600/4210 (38%) loss 0.2411 | 0.9 min elapsed, ~1.4 min left
+[14:29:21]   LoRA r=8 seed 2 epoch 1/2 step 1800/4210 (43%) loss 0.2395 | 1.0 min elapsed, ~1.3 min left
+[14:29:28]   LoRA r=8 seed 2 epoch 1/2 step 2000/4210 (48%) loss 0.2369 | 1.1 min elapsed, ~1.2 min left
+[14:29:34]   LoRA r=8 seed 2 epoch 2/2 step 2200/4210 (52%) loss 0.2198 | 1.2 min elapsed, ~1.1 min left
+[14:29:41]   LoRA r=8 seed 2 epoch 2/2 step 2400/4210 (57%) loss 0.2119 | 1.3 min elapsed, ~1.0 min left
+[14:29:47]   LoRA r=8 seed 2 epoch 2/2 step 2600/4210 (62%) loss 0.1911 | 1.4 min elapsed, ~0.9 min left
+[14:29:54]   LoRA r=8 seed 2 epoch 2/2 step 2800/4210 (67%) loss 0.1943 | 1.5 min elapsed, ~0.8 min left
+[14:30:00]   LoRA r=8 seed 2 epoch 2/2 step 3000/4210 (71%) loss 0.1985 | 1.6 min elapsed, ~0.7 min left
+[14:30:07]   LoRA r=8 seed 2 epoch 2/2 step 3200/4210 (76%) loss 0.1891 | 1.7 min elapsed, ~0.6 min left
+[14:30:13]   LoRA r=8 seed 2 epoch 2/2 step 3400/4210 (81%) loss 0.1924 | 1.9 min elapsed, ~0.4 min left
+[14:30:20]   LoRA r=8 seed 2 epoch 2/2 step 3600/4210 (86%) loss 0.1873 | 2.0 min elapsed, ~0.3 min left
+[14:30:27]   LoRA r=8 seed 2 epoch 2/2 step 3800/4210 (90%) loss 0.1931 | 2.1 min elapsed, ~0.2 min left
+[14:30:33]   LoRA r=8 seed 2 epoch 2/2 step 4000/4210 (95%) loss 0.1865 | 2.2 min elapsed, ~0.1 min left
+[14:30:39]   LoRA r=8 seed 2 epoch 2/2 step 4200/4210 (100%) loss 0.1883 | 2.3 min elapsed, ~0.0 min left
+[14:30:40]   LoRA r=8 seed 2 epoch 2/2 step 4210/4210 (100%) loss 0.2302 | 2.3 min elapsed, ~0.0 min left
+[14:30:40] E5 LoRA r=8 seed 2: 90.94% (739586 trainable parameters)
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1188.88it/s]
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: /mnt/e/linear_alg_project/svd_experiments/data/models/distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_layer_norm.weight | UNEXPECTED | 
+vocab_projector.bias    | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+vocab_transform.weight  | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+classifier.bias         | MISSING    | 
+classifier.weight       | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+pre_classifier.weight   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+[14:30:49]   LoRA r=16 seed 2 epoch 1/2 step 200/4210 (5%) loss 0.4528 | 0.1 min elapsed, ~2.2 min left
+[14:30:55]   LoRA r=16 seed 2 epoch 1/2 step 400/4210 (10%) loss 0.3047 | 0.2 min elapsed, ~2.1 min left
+[14:31:02]   LoRA r=16 seed 2 epoch 1/2 step 600/4210 (14%) loss 0.2742 | 0.3 min elapsed, ~2.0 min left
+[14:31:08]   LoRA r=16 seed 2 epoch 1/2 step 800/4210 (19%) loss 0.2784 | 0.4 min elapsed, ~1.9 min left
+[14:31:15]   LoRA r=16 seed 2 epoch 1/2 step 1000/4210 (24%) loss 0.2512 | 0.5 min elapsed, ~1.8 min left
+[14:31:21]   LoRA r=16 seed 2 epoch 1/2 step 1200/4210 (29%) loss 0.2482 | 0.7 min elapsed, ~1.6 min left
+[14:31:28]   LoRA r=16 seed 2 epoch 1/2 step 1400/4210 (33%) loss 0.2426 | 0.8 min elapsed, ~1.5 min left
+[14:31:34]   LoRA r=16 seed 2 epoch 1/2 step 1600/4210 (38%) loss 0.2330 | 0.9 min elapsed, ~1.4 min left
+[14:31:41]   LoRA r=16 seed 2 epoch 1/2 step 1800/4210 (43%) loss 0.2311 | 1.0 min elapsed, ~1.3 min left
+[14:31:47]   LoRA r=16 seed 2 epoch 1/2 step 2000/4210 (48%) loss 0.2296 | 1.1 min elapsed, ~1.2 min left
+[14:31:54]   LoRA r=16 seed 2 epoch 2/2 step 2200/4210 (52%) loss 0.2084 | 1.2 min elapsed, ~1.1 min left
+[14:32:00]   LoRA r=16 seed 2 epoch 2/2 step 2400/4210 (57%) loss 0.1961 | 1.3 min elapsed, ~1.0 min left
+[14:32:07]   LoRA r=16 seed 2 epoch 2/2 step 2600/4210 (62%) loss 0.1754 | 1.4 min elapsed, ~0.9 min left
+[14:32:13]   LoRA r=16 seed 2 epoch 2/2 step 2800/4210 (67%) loss 0.1799 | 1.5 min elapsed, ~0.8 min left
+[14:32:20]   LoRA r=16 seed 2 epoch 2/2 step 3000/4210 (71%) loss 0.1817 | 1.6 min elapsed, ~0.7 min left
+[14:32:26]   LoRA r=16 seed 2 epoch 2/2 step 3200/4210 (76%) loss 0.1751 | 1.7 min elapsed, ~0.5 min left
+[14:32:33]   LoRA r=16 seed 2 epoch 2/2 step 3400/4210 (81%) loss 0.1801 | 1.8 min elapsed, ~0.4 min left
+[14:32:39]   LoRA r=16 seed 2 epoch 2/2 step 3600/4210 (86%) loss 0.1775 | 2.0 min elapsed, ~0.3 min left
+[14:32:46]   LoRA r=16 seed 2 epoch 2/2 step 3800/4210 (90%) loss 0.1779 | 2.1 min elapsed, ~0.2 min left
+[14:32:52]   LoRA r=16 seed 2 epoch 2/2 step 4000/4210 (95%) loss 0.1658 | 2.2 min elapsed, ~0.1 min left
+[14:32:59]   LoRA r=16 seed 2 epoch 2/2 step 4200/4210 (100%) loss 0.1720 | 2.3 min elapsed, ~0.0 min left
+[14:32:59]   LoRA r=16 seed 2 epoch 2/2 step 4210/4210 (100%) loss 0.1930 | 2.3 min elapsed, ~0.0 min left
+[14:32:59] E5 LoRA r=16 seed 2: 91.06% (887042 trainable parameters)
+[14:33:01] E5: Delta W spectra and energies written
+[14:33:01] ===== e5 finished in 48.1 min =====
+[14:33:01] done. Results are in /mnt/e/linear_alg_project/svd_experiments/results
+EXIT=0

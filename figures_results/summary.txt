@@ -1,0 +1,32 @@
+cnn: baseline 91.82 +- 0.18% over 3 seeds, 1214666 params
+mlp: baseline 89.62 +- 0.29% over 3 seeds, 535818 params
+cnn inputs: mean k90/full-rank = 1.89
+cnn trained: mean k90/full-rank = 0.48
+cnn update: mean k90/full-rank = 0.66
+mlp inputs: mean k90/full-rank = 0.16
+mlp trained: mean k90/full-rank = 0.35
+mlp update: mean k90/full-rank = 0.29
+cnn rho=0.1: plain 10.00% vs data-aware 10.01% (no FT)
+cnn rho=0.2: plain 11.30% vs data-aware 20.86% (no FT)
+cnn rho=0.3: plain 29.07% vs data-aware 19.98% (no FT)
+cnn rho=0.4: plain 62.29% vs data-aware 60.12% (no FT)
+cnn rho=0.5: plain 75.05% vs data-aware 76.39% (no FT)
+cnn rho=0.6: plain 84.41% vs data-aware 88.24% (no FT)
+cnn rho=0.7: plain 87.92% vs data-aware 91.07% (no FT)
+cnn rho=0.8: plain 89.13% vs data-aware 91.57% (no FT)
+cnn rho=0.9: plain 90.92% vs data-aware 91.65% (no FT)
+mlp rho=0.1: plain 85.36% vs data-aware 86.44% (no FT)
+mlp rho=0.2: plain 88.67% vs data-aware 88.81% (no FT)
+mlp rho=0.3: plain 89.09% vs data-aware 89.19% (no FT)
+mlp rho=0.4: plain 89.27% vs data-aware 89.30% (no FT)
+mlp rho=0.5: plain 89.38% vs data-aware 89.37% (no FT)
+mlp rho=0.6: plain 89.51% vs data-aware 89.46% (no FT)
+mlp rho=0.7: plain 89.56% vs data-aware 89.47% (no FT)
+mlp rho=0.8: plain 89.55% vs data-aware 89.52% (no FT)
+mlp rho=0.9: plain 89.59% vs data-aware 89.53% (no FT)
+full r=0: 90.29% (66955010 trainable)
+lora r=1: 89.14% (610562 trainable)
+lora r=2: 89.30% (628994 trainable)
+lora r=4: 89.22% (665858 trainable)
+lora r=8: 90.18% (739586 trainable)
+lora r=16: 90.33% (887042 trainable)

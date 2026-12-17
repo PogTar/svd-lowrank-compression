@@ -1,0 +1,15 @@
+\begin{tabular}{@{}llcccc@{}}
+\toprule
+Model & Method & $\rho=0.3$ & $\rho=0.5$ & $\rho=0.7$ & Uncompressed \\
+\midrule
+MLP & Plain SVD & 89.1 $\pm$ 0.1 & 89.4 $\pm$ 0.3 & 89.6 $\pm$ 0.2 & \multirow{4}{*}{89.6} \\
+ & Data-aware SVD & 89.2 $\pm$ 0.3 & 89.4 $\pm$ 0.3 & 89.5 $\pm$ 0.3 &  \\
+ & Plain SVD + FT & 89.9 $\pm$ 0.1 & 90.2 $\pm$ 0.1 & 90.3 $\pm$ 0.2 &  \\
+ & Data-aware SVD + FT & 90.2 $\pm$ 0.0 & 90.3 $\pm$ 0.1 & 90.3 $\pm$ 0.1 &  \\
+\midrule
+CNN & Plain SVD & 29.1 $\pm$ 4.6 & 75.0 $\pm$ 6.7 & 87.9 $\pm$ 0.6 & \multirow{4}{*}{91.8} \\
+ & Data-aware SVD & 20.0 $\pm$ 4.8 & 76.4 $\pm$ 4.5 & 91.1 $\pm$ 0.1 &  \\
+ & Plain SVD + FT & 89.3 $\pm$ 0.3 & 90.8 $\pm$ 0.3 & 91.4 $\pm$ 0.0 &  \\
+ & Data-aware SVD + FT & 89.0 $\pm$ 0.1 & 90.7 $\pm$ 0.2 & 91.3 $\pm$ 0.2 &  \\
+\bottomrule
+\end{tabular}

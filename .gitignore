@@ -1,0 +1,24 @@
+# environment
+.venv/
+__pycache__/
+*.pyc
+
+# downloaded data and local model files (large; re-created by the scripts, see README)
+data/
+
+# trained weights (not needed for the paper; re-created by E1)
+checkpoints/
+checkpoints_quick/
+
+# smoke-test outputs (python run_all.py --quick)
+results_quick/
+figures_results_quick/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# archives
+*.zip
