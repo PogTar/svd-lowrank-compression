@@ -79,7 +79,7 @@ Open **PowerShell** and run:
 nvidia-smi
 ```
 
-You should see the RTX 3090 and a driver version. If the command is not found, install the
+You should see the RTX 3060 and a driver version. If the command is not found, install the
 latest driver from nvidia.com (GeForce drivers) and restart.
 
 ## 2. Install Python and create an environment
@@ -127,7 +127,7 @@ pip install -r requirements.txt
 python -c "import torch; print(torch.__version__, torch.cuda.is_available(), torch.cuda.get_device_name(0))"
 ```
 
-Expected: `... True NVIDIA GeForce RTX 3090`. If it prints `False`, PyTorch is a CPU build —
+Expected: `... True NVIDIA GeForce RTX 3060`. If it prints `False`, PyTorch is a CPU build —
 repeat step 3 (first `pip uninstall torch torchvision`).
 
 ## 6. Smoke test (1–3 minutes)
@@ -147,7 +147,7 @@ python run_all.py
 ```
 
 First run downloads Fashion-MNIST and CIFAR-10 (~200 MB into `data/`) and DistilBERT + SST-2
-from Hugging Face (~300 MB). Rough time on an RTX 3090: **3–5 hours in total**
+from Hugging Face (~300 MB). Rough time on an RTX 3060: **3–5 hours in total**
 (E1 ≈ 20–30 min, E3 ≈ 45–60 min, E4 ≈ 45–60 min, E5 ≈ 1.5–2.5 h, the rest minutes).
 These are estimates; the log prints the time of every step.
 
@@ -172,17 +172,6 @@ python run_all.py --only e3 --fresh    # redo E3 from scratch
 **Interrupted?** Just run the same command again: finished rows are kept and skipped.
 To keep the PC from sleeping during the run: *Settings → System → Power → Screen and sleep →
 Never* (while plugged in).
-
-## 8. Sending the results back
-
-Everything needed for the paper is in two folders:
-
-* `results\` — all CSV files;
-* `figures_results\` — figures (PDF/PNG), `table_main.tex`, `summary.txt`.
-
-Either zip these two folders and attach the zip in the chat, or open the chat in the Claude
-desktop app on this PC and connect this folder with **Add folder**, so Claude can read them
-directly. The `checkpoints\` folder (trained weights) is not needed.
 
 ---
 
